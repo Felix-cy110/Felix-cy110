@@ -35,17 +35,13 @@ I'm a developer and security researcher working across **network & mobile securi
 
 ## Selected projects
 
+### 🟣 [Tutti](https://github.com/tutti-os/tutti)
+
+An open-source real-time shared workspace where people and AI agents work with connected context, files, apps, and tasks.
+
 ### 🔵 [CampusX](https://github.com/Felix-cy110/CampusX-wx)
 
 A full campus product spanning a native WeChat Mini Program, a Vue 3 administration console, and Spring Boot services. It covers social content, a second-hand marketplace, errands, teacher ratings, real-time chat, governance, and operational workflows.
-
-### 🦀 [process-pool](https://github.com/Felix-cy110/process-pool)
-
-A reusable Rust process pool offering Java-style thread pool configuration and a JSON-RPC interface for managing worker processes.
-
-### 🟣 Past open-source work — [Tutti](https://github.com/tutti-os/tutti)
-
-Previously built **Tutti**, an open-source shared workspace for connecting people and AI agents across shared context, files, apps, and tasks *(no longer actively developed)*.
 
 <sub>Also explored quantitative multi-agent workflows in <a href="https://github.com/Felix-cy110/Quant_Agents">Quant_Agents</a>.</sub>
 
