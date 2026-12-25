@@ -35,9 +35,17 @@ I'm a developer and security researcher working across **network & mobile securi
 
 ## Selected projects
 
-### 🟣 [Tutti](https://github.com/tutti-os/tutti)
+### 🟣 [Tutti](https://github.com/tutti-os/tutti) · [Website](https://tutti.sh/) — **4k+ ⭐**
 
-An open-source real-time shared workspace where people and AI agents work with connected context, files, apps, and tasks.
+> **Where people and agents build in tune.**
+
+An open-source, local-first shared workspace (**4,000+ GitHub stars · 370+ forks**) where people and AI agents collaborate across connected context, files, apps, and tasks. Enables Codex, Claude Code, and other coding agents to build directly on one another's output through unified multi-agent orchestration and MCP integration — without turning the human into a messenger between isolated tools.
+
+<p>
+  <a href="https://github.com/tutti-os/tutti"><img alt="Tutti GitHub stars" src="https://img.shields.io/github/stars/tutti-os/tutti?style=flat-square&amp;logo=github&amp;color=6C63FF&amp;label=Stars" /></a>
+  <a href="https://github.com/tutti-os/tutti/network/members"><img alt="Tutti GitHub forks" src="https://img.shields.io/github/forks/tutti-os/tutti?style=flat-square&amp;logo=github&amp;color=0A84FF&amp;label=Forks" /></a>
+  <a href="https://github.com/tutti-os/tutti/blob/main/LICENSE"><img alt="Tutti Apache 2.0 license" src="https://img.shields.io/badge/License-Apache--2.0-5DE4FF?style=flat-square" /></a>
+</p>
 
 ### 🔵 [CampusX](https://github.com/Felix-cy110/CampusX-wx)
 
